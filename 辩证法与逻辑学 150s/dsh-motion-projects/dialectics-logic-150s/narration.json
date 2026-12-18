@@ -1,0 +1,12 @@
+{
+  "title": "辩证法与逻辑学",
+  "provider": "edge",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+0%",
+  "duration": 150,
+  "lines": [
+    { "id": 1, "start": 0.1, "text": "先看一个问题。" },
+    { "id": 2, "start": 33.2, "text": "把关系画出来，答案就清楚了。" },
+    { "id": 3, "start": 102.2, "text": "这就是我们要记住的一句话。" }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "projectId": "qumei-120s-8b6f79",
+  "project": "qumei-120s",
+  "mode": "full",
+  "createdAt": "2026-12-06T07:44:35.225Z",
+  "stages": {
+    "requirements": {
+      "label": "需求",
+      "status": "approved",
+      "at": "2026-12-06T07:44:36.942Z",
+      "by": "agent",
+      "confirmation": "q_ask_20261206",
+      "note": "七题已答：审美向观众/构成主义/静音/120s/竖屏/30fps/无旁白",
+      "brief": {
+        "duration": "120s",
+        "aspect": "1080x1920",
+        "fps": "30fps",
+        "delivery": "silent",
+        "style": "avant-constructivist",
+        "audience": "high",
+        "narration": "none"
+      },
+      "briefHash": "f1e63d6fc8c69f30b84d1edf1a08696a978620f107b99144d6ee9cba29c96497"
+    },
+    "script": {
+      "label": "脚本",
+      "status": "approved",
+      "at": "2026-12-06T07:53:09.668Z",
+      "by": "agent",
+      "confirmation": "q_ask_20261206",
+      "note": "分镜与文案（无声版）"
+    },
+    "storyboard": {
+      "label": "分镜",
+      "status": "approved",
+      "at": "2026-12-06T07:53:11.438Z",
+      "by": "agent",
+      "confirmation": "q_ask_20261206",
+      "note": "11 拍分镜表"
+    },
+    "animatic": {
+      "label": "Animatic",
+      "status": "approved",
+      "at": "2026-12-06T07:53:21.734Z",
+      "by": "agent",
+      "confirmation": "q_ask_20261206",
+      "note": "静音片：分镜表 + timeline.json 的 11 个 cue 作为时序预演"
+    },
+    "look": {
+      "label": "视觉（DESIGN + 3 帧）",
+      "status": "approved",
+      "at": "2026-12-06T07:53:23.377Z",
+      "by": "agent",
+      "confirmation": "q_ask_20261206",
+      "note": "四张风格帧（构成主义）"
+    },
+    "delivery": {
+      "label": "交付清单",
+      "status": "approved",
+      "at": "2026-12-06T07:53:25.025Z",
+      "by": "agent",
+      "confirmation": "q_ask_20261206",
+      "note": "1080x1920 / 30fps / 120s / 无音轨"
+    },
+    "start": {
+      "label": "开工",
+      "status": "approved",
+      "at": "2026-12-06T07:53:26.765Z",
+      "by": "agent",
+      "confirmation": "q_ask_20261206",
+      "note": "用户答"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "ok": true,
+  "provider": "edge",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "volume": "+0%",
+  "text": "不管你站哪一边，先得明白：什么是所有制。",
+  "duration": 4.44,
+  "speechEnd": 3.839,
+  "words": [
+    {
+      "text": "不管",
+      "start": 0.1015,
+      "end": 0.4237
+    },
+    {
+      "text": "你",
+      "start": 0.4366,
+      "end": 0.5397
+    },
+    {
+      "text": "站",
+      "start": 0.5397,
+      "end": 0.7201
+    },
+    {
+      "text": "哪",
+      "start": 0.733,
+      "end": 0.9263
+    },
+    {
+      "text": "一边",
+      "start": 0.9263,
+      "end": 1.3258
+    },
+    {
+      "text": "先",
+      "start": 1.5964,
+      "end": 1.8025
+    },
+    {
+      "text": "得",
+      "start": 1.8026,
+      "end": 1.9186
+    },
+    {
+      "text": "明白",
+      "start": 1.9315,
+      "end": 2.3954
+    },
+    {
+      "text": "什么",
+      "start": 2.7046,
+      "end": 2.9624
+    },
+    {
+      "text": "是",
+      "start": 2.9624,
+      "end": 3.117
+    },
+    {
+      "text": "所有制",
+      "start": 3.1299,
+      "end": 3.8387
+    }
+  ],
+  "attempt": 1,
+  "key": "6a9341d0efe962939b2cde706918e8a1f39f637ed73e281cce43ccfe5d1c5ad6",
+  "createdAt": "2026-11-22T02:25:23.032Z"
+}

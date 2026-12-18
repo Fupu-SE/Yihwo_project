@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "provider": "edge",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "volume": "+0%",
+  "text": "这样，所有制的关系才真正成立。",
+  "duration": 3.84,
+  "speechEnd": 3.246,
+  "words": [
+    {
+      "text": "这样",
+      "start": 0.1015,
+      "end": 0.6041
+    },
+    {
+      "text": "所有制",
+      "start": 0.9263,
+      "end": 1.4546
+    },
+    {
+      "text": "的",
+      "start": 1.4546,
+      "end": 1.5448
+    },
+    {
+      "text": "关系",
+      "start": 1.5577,
+      "end": 2.099
+    },
+    {
+      "text": "才",
+      "start": 2.202,
+      "end": 2.3825
+    },
+    {
+      "text": "真正",
+      "start": 2.3954,
+      "end": 2.782
+    },
+    {
+      "text": "成立",
+      "start": 2.7948,
+      "end": 3.2459
+    }
+  ],
+  "attempt": 1,
+  "key": "144b4b354d73c516995daf509d10b6e938d1729162109c458b05f07da818af75",
+  "createdAt": "2026-11-22T02:25:33.969Z"
+}

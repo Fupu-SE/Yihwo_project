@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "projectId": "ownership-150s-bd7524",
+  "project": "D:\\视频\\所有制\\dsh-motion-projects\\ownership-150s",
+  "mode": "full",
+  "createdAt": "2026-11-22T02:06:57.703Z",
+  "stages": {
+    "requirements": {
+      "label": "需求",
+      "status": "approved",
+      "at": "2026-11-22T02:06:58.779Z",
+      "by": "agent",
+      "confirmation": "q_copy_mode_150s",
+      "note": "用户确认七题 + 文案 150 秒",
+      "brief": {
+        "duration": "150s",
+        "aspect": "1080x1920",
+        "fps": "30fps",
+        "delivery": "narrated",
+        "style": "3b1b",
+        "audience": "intro",
+        "narration": "zh-warm"
+      },
+      "briefHash": "df709af317e203a2f40c3d55dafc6e778e760d81e6deeecdd9743cdcf9777fa5"
+    },
+    "script": {
+      "label": "脚本",
+      "status": "approved",
+      "at": "2026-11-22T02:06:59.867Z",
+      "by": "agent",
+      "confirmation": null,
+      "note": "用户确认 150s 文案（原文为骨）"
+    },
+    "storyboard": {
+      "label": "分镜",
+      "status": "approved",
+      "at": "2026-11-22T02:07:00.974Z",
+      "by": "agent",
+      "confirmation": null,
+      "note": "用户确认 24 镜分镜表"
+    },
+    "animatic": {
+      "label": "Animatic",
+      "status": "approved",
+      "at": "2026-11-22T02:33:51.878Z",
+      "by": "agent",
+      "confirmation": null,
+      "note": "用户要求直接出片；用关键帧与旁白时间码代替 animatic"
+    },
+    "look": {
+      "label": "视觉（DESIGN + 3 帧）",
+      "status": "approved",
+      "at": "2026-11-22T02:33:52.752Z",
+      "by": "agent",
+      "confirmation": null,
+      "note": "DESIGN.md + 3 张风格帧已出"
+    },
+    "delivery": {
+      "label": "交付清单",
+      "status": "approved",
+      "at": "2026-11-22T02:33:53.562Z",
+      "by": "agent",
+      "confirmation": null,
+      "note": "1080x1920 / 30fps / 旁白+硬字幕 / mp4"
+    },
+    "start": {
+      "label": "开工",
+      "status": "approved",
+      "at": "2026-11-22T02:33:54.439Z",
+      "by": "agent",
+      "confirmation": "q_direct_full_video",
+      "note": "用户：直接给我完整视频"
+    }
+  }
+}

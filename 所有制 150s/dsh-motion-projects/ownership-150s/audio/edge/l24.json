@@ -1,0 +1,76 @@
+{
+  "ok": true,
+  "provider": "edge",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "volume": "+0%",
+  "text": "所有制，是受社会承认和制度保障的排他性支配关系。",
+  "duration": 5.664,
+  "speechEnd": 5.063,
+  "words": [
+    {
+      "text": "所有制",
+      "start": 0.1015,
+      "end": 0.8747
+    },
+    {
+      "text": "是",
+      "start": 1.1711,
+      "end": 1.3644
+    },
+    {
+      "text": "受",
+      "start": 1.3644,
+      "end": 1.5964
+    },
+    {
+      "text": "社会",
+      "start": 1.6222,
+      "end": 1.9443
+    },
+    {
+      "text": "承认",
+      "start": 1.9572,
+      "end": 2.4598
+    },
+    {
+      "text": "和",
+      "start": 2.4856,
+      "end": 2.666
+    },
+    {
+      "text": "制度",
+      "start": 2.6789,
+      "end": 2.9882
+    },
+    {
+      "text": "保障",
+      "start": 3.001,
+      "end": 3.4263
+    },
+    {
+      "text": "的",
+      "start": 3.4263,
+      "end": 3.5552
+    },
+    {
+      "text": "排他性",
+      "start": 3.5809,
+      "end": 4.1737
+    },
+    {
+      "text": "支配",
+      "start": 4.1995,
+      "end": 4.5088
+    },
+    {
+      "text": "关系",
+      "start": 4.5217,
+      "end": 5.0629
+    }
+  ],
+  "attempt": 1,
+  "key": "66d944f4e8e61c8583d4ed379f87aaa9b952cc204ce97e1109c87115f3bafe00",
+  "createdAt": "2026-11-22T02:26:17.492Z"
+}

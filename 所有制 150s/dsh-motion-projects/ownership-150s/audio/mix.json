@@ -1,0 +1,238 @@
+{
+  "project": "D:\\视频\\所有制\\dsh-motion-projects\\ownership-150s",
+  "timing": "D:\\视频\\所有制\\dsh-motion-projects\\ownership-150s\\audio\\edge\\timing.json",
+  "premaster": "D:\\视频\\所有制\\dsh-motion-projects\\ownership-150s\\audio\\premaster.wav",
+  "master": "D:\\视频\\所有制\\dsh-motion-projects\\ownership-150s\\audio\\master.wav",
+  "music": "D:\\视频\\所有制\\Sparalyzed - SimpsonWave1995.mp3",
+  "duration": 142.6,
+  "stems": 25,
+  "voiceRms": 0.122787,
+  "musicRms": 0.021835,
+  "duck": 0.4,
+  "loudness": {
+    "lufs": -14.01,
+    "truePeakDb": -1,
+    "lra": 6.1
+  },
+  "stream": {
+    "sample_rate": "48000",
+    "channels": 2,
+    "bits_per_sample": 24
+  },
+  "gaps": [
+    {
+      "kind": "lead",
+      "from": 0,
+      "to": 0.25,
+      "duration": 0.25,
+      "mixDb": -43.6,
+      "voiceDb": -180
+    },
+    {
+      "kind": "between",
+      "from": 2.027,
+      "to": 2.207,
+      "duration": 0.18,
+      "mixDb": -41.9,
+      "voiceDb": -60.6
+    },
+    {
+      "kind": "between",
+      "from": 6.046,
+      "to": 6.426,
+      "duration": 0.38,
+      "mixDb": -36.8,
+      "voiceDb": -39.4
+    },
+    {
+      "kind": "between",
+      "from": 12.687,
+      "to": 12.867,
+      "duration": 0.18,
+      "mixDb": -36.5,
+      "voiceDb": -74.1
+    },
+    {
+      "kind": "between",
+      "from": 17.311,
+      "to": 17.491,
+      "duration": 0.18,
+      "mixDb": -38,
+      "voiceDb": -41.3
+    },
+    {
+      "kind": "between",
+      "from": 21.587,
+      "to": 21.767,
+      "duration": 0.18,
+      "mixDb": -35.7,
+      "voiceDb": -51
+    },
+    {
+      "kind": "between",
+      "from": 25.013,
+      "to": 28.81,
+      "duration": 3.797,
+      "mixDb": -33.5,
+      "voiceDb": -54.8
+    },
+    {
+      "kind": "between",
+      "from": 30.445,
+      "to": 30.702,
+      "duration": 0.257,
+      "mixDb": -34,
+      "voiceDb": -58.2
+    },
+    {
+      "kind": "between",
+      "from": 34.36,
+      "to": 34.54,
+      "duration": 0.18,
+      "mixDb": -32.8,
+      "voiceDb": -66.8
+    },
+    {
+      "kind": "between",
+      "from": 42.348,
+      "to": 42.84,
+      "duration": 0.492,
+      "mixDb": -32.5,
+      "voiceDb": -55.9
+    },
+    {
+      "kind": "between",
+      "from": 46.601,
+      "to": 47.124,
+      "duration": 0.523,
+      "mixDb": -34.6,
+      "voiceDb": -53.9
+    },
+    {
+      "kind": "between",
+      "from": 52.573,
+      "to": 57.37,
+      "duration": 4.797,
+      "mixDb": -33.9,
+      "voiceDb": -73.3
+    },
+    {
+      "kind": "between",
+      "from": 59.082,
+      "to": 59.262,
+      "duration": 0.18,
+      "mixDb": -34.4,
+      "voiceDb": -53.7
+    },
+    {
+      "kind": "between",
+      "from": 65.613,
+      "to": 65.793,
+      "duration": 0.18,
+      "mixDb": -34.1,
+      "voiceDb": -68.6
+    },
+    {
+      "kind": "between",
+      "from": 70.688,
+      "to": 70.868,
+      "duration": 0.18,
+      "mixDb": -39.2,
+      "voiceDb": -66.9
+    },
+    {
+      "kind": "between",
+      "from": 82.157,
+      "to": 85.93,
+      "duration": 3.773,
+      "mixDb": -37.8,
+      "voiceDb": -58.3
+    },
+    {
+      "kind": "between",
+      "from": 88.068,
+      "to": 88.536,
+      "duration": 0.468,
+      "mixDb": -38.7,
+      "voiceDb": -56.7
+    },
+    {
+      "kind": "between",
+      "from": 91.369,
+      "to": 91.549,
+      "duration": 0.18,
+      "mixDb": -34.7,
+      "voiceDb": -72.5
+    },
+    {
+      "kind": "between",
+      "from": 99.112,
+      "to": 99.292,
+      "duration": 0.18,
+      "mixDb": -32.9,
+      "voiceDb": -44.7
+    },
+    {
+      "kind": "between",
+      "from": 103.736,
+      "to": 104.244,
+      "duration": 0.508,
+      "mixDb": -33,
+      "voiceDb": -55.5
+    },
+    {
+      "kind": "between",
+      "from": 110.802,
+      "to": 114.49,
+      "duration": 3.688,
+      "mixDb": -33.6,
+      "voiceDb": -50.6
+    },
+    {
+      "kind": "between",
+      "from": 120.365,
+      "to": 120.666,
+      "duration": 0.301,
+      "mixDb": -33.5,
+      "voiceDb": -43.9
+    },
+    {
+      "kind": "between",
+      "from": 124.195,
+      "to": 124.375,
+      "duration": 0.18,
+      "mixDb": -29.6,
+      "voiceDb": -30.5
+    },
+    {
+      "kind": "between",
+      "from": 132.648,
+      "to": 132.828,
+      "duration": 0.18,
+      "mixDb": -33.4,
+      "voiceDb": -44.2
+    },
+    {
+      "kind": "between",
+      "from": 137.891,
+      "to": 138.071,
+      "duration": 0.18,
+      "mixDb": -53.6,
+      "voiceDb": -64.2
+    },
+    {
+      "kind": "tail",
+      "from": 142.129,
+      "to": 142.6,
+      "duration": 0.471,
+      "mixDb": -51.5,
+      "voiceDb": -49.8
+    }
+  ],
+  "warnings": [
+    "��϶ 0.00�C0.25s ֻ�� -43.6 dB������ -40.0 dB�����ִ��������е���",
+    "��϶ 2.03�C2.21s ֻ�� -41.9 dB������ -40.0 dB�����ִ��������е���",
+    "��϶ 137.89�C138.07s ֻ�� -53.6 dB������ -40.0 dB�����ִ��������е���",
+    "��϶ 142.13�C142.60s ֻ�� -51.5 dB������ -40.0 dB�����ִ��������е���"
+  ]
+}

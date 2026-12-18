@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "projectId": "manifesto-cast-open-15s-7f31c2",
+  "project": "D:\\视频\\林枫熠火（姐姐）视频制作\\共产党宣言人物志 片头 15s\\dsh-motion-projects\\manifesto-cast-open-15s",
+  "mode": "light",
+  "createdAt": "2026-12-10T12:57:09.209Z",
+  "stages": {
+    "requirements": {
+      "label": "需求",
+      "status": "approved",
+      "at": "2026-12-11T12:47:37.812Z",
+      "by": "agent",
+      "confirmation": "q_turn7",
+      "note": "用户：替换成 10s 强动态版",
+      "brief": {
+        "duration": "10s",
+        "aspect": "1920x1080",
+        "fps": "30fps",
+        "delivery": "silent",
+        "style": "constructivist",
+        "audience": "人文社科泛科普",
+        "narration": "none"
+      },
+      "briefHash": "74d8ac911c55bd8d6bb9d0f14b24def315ae9546e1c82772875836ae20fe5f17"
+    },
+    "script_storyboard": {
+      "label": "脚本 + 分镜",
+      "status": "pending",
+      "at": null,
+      "by": "agent",
+      "confirmation": null,
+      "note": "需求已更新，需重新确认"
+    },
+    "look": {
+      "label": "视觉（DESIGN + 3 帧）",
+      "status": "pending",
+      "at": null,
+      "by": "agent",
+      "confirmation": null,
+      "note": "需求已更新，需重新确认"
+    },
+    "start": {
+      "label": "开工",
+      "status": "pending",
+      "at": null,
+      "by": "agent",
+      "confirmation": null,
+      "note": "需求已更新，需重新确认"
+    }
+  }
+}

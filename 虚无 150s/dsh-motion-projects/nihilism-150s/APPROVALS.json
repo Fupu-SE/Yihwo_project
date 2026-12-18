@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "projectId": "nihilism-150s-d2a72e",
+  "project": "D:/视频/林枫熠火（姐姐）视频制作/虚无 150s/dsh-motion-projects/nihilism-150s",
+  "mode": "full",
+  "createdAt": "2026-12-12T10:54:58.273Z",
+  "stages": {
+    "requirements": {
+      "label": "需求",
+      "status": "approved",
+      "at": "2026-12-12T11:13:10.169Z",
+      "by": "agent",
+      "confirmation": "q_nihilism_render",
+      "note": "用户：好的 —— 按此版出 150s 无声成片",
+      "brief": {
+        "duration": "150s",
+        "aspect": "1080x1920",
+        "fps": "30fps",
+        "delivery": "silent",
+        "style": "constructivist-avantgarde",
+        "audience": "intro",
+        "narration": "none"
+      },
+      "briefHash": "91246ac374957e1f624c886b831e449c8368509b4e0f55edda9af9a3f1278b6d"
+    },
+    "script": {
+      "label": "脚本",
+      "status": "approved",
+      "at": "2026-12-12T11:13:20.865Z",
+      "by": "agent",
+      "confirmation": null,
+      "note": "13 镜脚本，1050 字精剪至约 330 字上屏"
+    },
+    "storyboard": {
+      "label": "分镜",
+      "status": "approved",
+      "at": "2026-12-12T11:13:23.222Z",
+      "by": "agent",
+      "confirmation": null,
+      "note": "分镜表见 脚本分镜.md"
+    },
+    "animatic": {
+      "label": "Animatic",
+      "status": "approved",
+      "at": "2026-12-12T11:13:25.654Z",
+      "by": "agent",
+      "confirmation": null,
+      "note": "静音片：用 13 帧关键帧代替 animatic"
+    },
+    "look": {
+      "label": "视觉（DESIGN + 3 帧）",
+      "status": "approved",
+      "at": "2026-12-12T11:13:28.022Z",
+      "by": "agent",
+      "confirmation": null,
+      "note": "DESIGN.md + 13 帧实帧（先锋构成主义）"
+    },
+    "delivery": {
+      "label": "交付清单",
+      "status": "approved",
+      "at": "2026-12-12T11:13:30.426Z",
+      "by": "agent",
+      "confirmation": null,
+      "note": "1080x1920 / 30fps / 无音轨 mp4"
+    },
+    "start": {
+      "label": "开工",
+      "status": "approved",
+      "at": "2026-12-12T11:13:32.721Z",
+      "by": "agent",
+      "confirmation": "q_nihilism_go",
+      "note": "用户回应"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+    "schema":  1,
+    "workspace":  "D:\\视频\\林枫熠火（姐姐）视频制作\\所有制 150s\\dsh-motion-projects",
+    "generatedAt":  "2026-11-22T01:58:48.068Z",
+    "projects":  [
+                     {
+                         "dir":  "ownership-150s",
+                         "id":  "ownership-150s-bd7524",
+                         "name":  "所有制：谁在真正占有？",
+                         "createdAt":  "2026-11-22T01:58:48.066Z",
+                         "primaryScene":  "scene.py"
+                     }
+                 ]
+}

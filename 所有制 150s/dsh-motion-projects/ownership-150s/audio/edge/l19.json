@@ -1,0 +1,71 @@
+{
+  "ok": true,
+  "provider": "edge",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "volume": "+0%",
+  "text": "工人名义上是所有者，却难以监督，也难以问责。",
+  "duration": 5.04,
+  "speechEnd": 4.444,
+  "words": [
+    {
+      "text": "工人",
+      "start": 0.1015,
+      "end": 0.4495
+    },
+    {
+      "text": "名义",
+      "start": 0.4753,
+      "end": 0.7974
+    },
+    {
+      "text": "上",
+      "start": 0.7974,
+      "end": 1.0165
+    },
+    {
+      "text": "是",
+      "start": 1.0165,
+      "end": 1.1325
+    },
+    {
+      "text": "所有者",
+      "start": 1.1454,
+      "end": 1.867
+    },
+    {
+      "text": "却",
+      "start": 2.1376,
+      "end": 2.318
+    },
+    {
+      "text": "难以",
+      "start": 2.3309,
+      "end": 2.6531
+    },
+    {
+      "text": "监督",
+      "start": 2.666,
+      "end": 3.1943
+    },
+    {
+      "text": "也",
+      "start": 3.4134,
+      "end": 3.5552
+    },
+    {
+      "text": "难以",
+      "start": 3.568,
+      "end": 3.8902
+    },
+    {
+      "text": "问责",
+      "start": 3.9031,
+      "end": 4.4443
+    }
+  ],
+  "attempt": 1,
+  "key": "c3f89c8b630fdfaacf5e41747c7665865bb651abdbd042fc2861f2fdf21836c4",
+  "createdAt": "2026-11-22T02:26:17.686Z"
+}

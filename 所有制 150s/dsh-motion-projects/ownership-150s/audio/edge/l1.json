@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "provider": "edge",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "volume": "+0%",
+  "text": "私有制，公有制。",
+  "duration": 2.376,
+  "speechEnd": 1.777,
+  "words": [
+    {
+      "text": "私有制",
+      "start": 0.1015,
+      "end": 0.849
+    },
+    {
+      "text": "公有制",
+      "start": 1.0809,
+      "end": 1.7768
+    }
+  ],
+  "attempt": 1,
+  "key": "9ac06f9954b6762fd5f2e62b598225d8a020b62afae61daba3cc943f73145cee",
+  "createdAt": "2026-11-22T02:25:23.295Z"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "workspace": "D:\\视频\\林枫熠火（姐姐）视频制作\\dsh-motion-projects",
+  "generatedAt": "2026-12-06T14:36:35.942Z",
+  "projects": [
+    {
+      "dir": "qumei-avant-90s",
+      "id": "qumei-avant-90s-c9bdb3",
+      "name": "祛魅老大哥",
+      "createdAt": "2026-12-06T14:36:35.940Z",
+      "primaryScene": "scene.py"
+    }
+  ]
+}

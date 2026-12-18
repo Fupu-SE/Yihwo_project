@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "title": "祛魅老大哥",
+  "durationSec": 120,
+  "fps": 30,
+  "cues": [
+    { "id": "poster", "at": 0.0, "hold": 9.0, "note": "海报全屏 + 标题压上" },
+    { "id": "questions", "at": 9.0, "hold": 9.0, "note": "三问硬切" },
+    { "id": "absence", "at": 18.0, "hold": 10.0, "note": "空相框：他从不出现" },
+    { "id": "posture", "at": 28.0, "hold": 12.0, "note": "电幕下的人形：按有人在看来安排动作" },
+    { "id": "rumor", "at": 40.0, "hold": 10.0, "note": "三人成虎：字块堆叠" },
+    { "id": "rule", "at": 50.0, "hold": 12.0, "note": "配方一：规则不可知" },
+    { "id": "vanish", "at": 62.0, "hold": 12.0, "note": "配方二：可见的消失" },
+    { "id": "selfwatch", "at": 74.0, "hold": 12.0, "note": "自我审查：表格里的勾" },
+    { "id": "apparatus", "at": 86.0, "hold": 12.0, "note": "机构：流程与印章" },
+    { "id": "disenchant", "at": 98.0, "hold": 12.0, "note": "祛魅：去脸、去魅、去全能" },
+    { "id": "close", "at": 110.0, "hold": 10.0, "note": "收束：不必恐惧，但要警惕" }
+  ]
+}

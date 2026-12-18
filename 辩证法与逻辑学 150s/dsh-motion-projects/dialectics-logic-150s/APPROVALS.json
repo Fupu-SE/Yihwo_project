@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "projectId": null,
+  "project": "dialectics-logic-150s",
+  "mode": "full",
+  "createdAt": "2026-11-29T04:01:20.938Z",
+  "stages": {
+    "requirements": {
+      "label": "需求",
+      "status": "approved",
+      "at": "2026-11-29T04:01:22.658Z",
+      "by": "agent",
+      "confirmation": "q_7q_whiteboard_150s",
+      "note": "用户七题：入门/暖白板/静音/150s/竖屏/30fps/无旁白，字幕要大",
+      "brief": {
+        "duration": "150s",
+        "aspect": "1080x1920",
+        "fps": "30fps",
+        "delivery": "silent",
+        "style": "whiteboard",
+        "audience": "intro",
+        "narration": "none"
+      },
+      "briefHash": "624863083d0f55836a4f36a84e0281f8bab3e19a77d391e86ac50f30120783a9"
+    },
+    "script": {
+      "label": "脚本",
+      "status": "approved",
+      "at": "2026-11-29T04:12:49.773Z",
+      "by": "agent",
+      "confirmation": null,
+      "note": "12 镜脚本，797 字精剪至约 640 字字幕"
+    },
+    "storyboard": {
+      "label": "分镜",
+      "status": "approved",
+      "at": "2026-11-29T04:12:49.910Z",
+      "by": "agent",
+      "confirmation": null,
+      "note": "分镜表见 脚本分镜.md"
+    },
+    "animatic": {
+      "label": "Animatic",
+      "status": "approved",
+      "at": "2026-11-29T04:12:50.035Z",
+      "by": "agent",
+      "confirmation": null,
+      "note": "用 12 帧关键帧代替 animatic（静音片，无旁白时间码）"
+    },
+    "look": {
+      "label": "视觉（DESIGN + 3 帧）",
+      "status": "approved",
+      "at": "2026-11-29T04:12:50.166Z",
+      "by": "agent",
+      "confirmation": null,
+      "note": "DESIGN.md + 3 张风格帧（暖白板/全身姐姐/四段式）"
+    },
+    "delivery": {
+      "label": "交付清单",
+      "status": "approved",
+      "at": "2026-11-29T04:12:50.304Z",
+      "by": "agent",
+      "confirmation": null,
+      "note": "1080x1920 / 30fps / 无音轨 mp4"
+    },
+    "start": {
+      "label": "开工",
+      "status": "approved",
+      "at": "2026-11-29T04:12:50.435Z",
+      "by": "agent",
+      "confirmation": "q_go_150s",
+      "note": "用户：开工，直接出 150s 成片"
+    }
+  }
+}

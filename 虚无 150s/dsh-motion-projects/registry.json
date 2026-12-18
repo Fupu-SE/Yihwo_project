@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "workspace": "D:\\视频\\林枫熠火（姐姐）视频制作\\虚无 150s\\dsh-motion-projects",
+  "generatedAt": "2026-12-12T10:50:51.222Z",
+  "projects": [
+    {
+      "dir": "nihilism-150s",
+      "id": "nihilism-150s-d2a72e",
+      "name": "虚无",
+      "createdAt": "2026-12-12T10:50:51.219Z",
+      "primaryScene": "scene.py"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "祛魅老大哥",
+  "provider": "edge",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+0%",
+  "duration": 90,
+  "lines": [
+    { "id": 1, "start": 0.1, "text": "先看一个问题。" },
+    { "id": 2, "start": 20, "text": "把关系画出来，答案就清楚了。" },
+    { "id": 3, "start": 61.4, "text": "这就是我们要记住的一句话。" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "title": "祛魅老大哥",
+  "durationSec": 90,
+  "fps": 30,
+  "cues": [
+    { "id": "hook", "at": 0.0, "hold": 16.2, "lineId": 1, "note": "开场：标题 + 一个问题" },
+    { "id": "point", "at": 19.8, "hold": 27, "lineId": 2, "note": "核心关系/公式" },
+    { "id": "close", "at": 61.2, "hold": 19.8, "lineId": 3, "note": "结论 + 收束" }
+  ]
+}

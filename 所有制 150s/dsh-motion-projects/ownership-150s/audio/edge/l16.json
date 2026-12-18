@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "provider": "edge",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "volume": "+0%",
+  "text": "这是苏联末期一位厂长。",
+  "duration": 2.736,
+  "speechEnd": 2.138,
+  "words": [
+    {
+      "text": "这是",
+      "start": 0.1015,
+      "end": 0.4237
+    },
+    {
+      "text": "苏联",
+      "start": 0.4366,
+      "end": 0.849
+    },
+    {
+      "text": "末期",
+      "start": 0.8619,
+      "end": 1.2614
+    },
+    {
+      "text": "一",
+      "start": 1.2871,
+      "end": 1.3773
+    },
+    {
+      "text": "位",
+      "start": 1.3773,
+      "end": 1.532
+    },
+    {
+      "text": "厂长",
+      "start": 1.5448,
+      "end": 2.1376
+    }
+  ],
+  "attempt": 1,
+  "key": "851da08c81a86e36eb37fbb3ff08606c4ef7b073506d150faca22fd724295aa3",
+  "createdAt": "2026-11-22T02:26:03.791Z"
+}

@@ -1,0 +1,76 @@
+{
+  "ok": true,
+  "provider": "edge",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "volume": "+0%",
+  "text": "我通过合法交易得到它，它现在在我手里。",
+  "duration": 4.224,
+  "speechEnd": 3.658,
+  "words": [
+    {
+      "text": "我",
+      "start": 0.1015,
+      "end": 0.2304
+    },
+    {
+      "text": "通过",
+      "start": 0.2433,
+      "end": 0.5655
+    },
+    {
+      "text": "合法",
+      "start": 0.5913,
+      "end": 0.9778
+    },
+    {
+      "text": "交易",
+      "start": 0.9907,
+      "end": 1.3257
+    },
+    {
+      "text": "得到",
+      "start": 1.3515,
+      "end": 1.7124
+    },
+    {
+      "text": "它",
+      "start": 1.7124,
+      "end": 1.983
+    },
+    {
+      "text": "它",
+      "start": 2.2665,
+      "end": 2.4083
+    },
+    {
+      "text": "现在",
+      "start": 2.4082,
+      "end": 2.8206
+    },
+    {
+      "text": "在",
+      "start": 2.8464,
+      "end": 3.0139
+    },
+    {
+      "text": "我",
+      "start": 3.0139,
+      "end": 3.117
+    },
+    {
+      "text": "手",
+      "start": 3.1299,
+      "end": 3.4392
+    },
+    {
+      "text": "里",
+      "start": 3.4392,
+      "end": 3.6582
+    }
+  ],
+  "attempt": 1,
+  "key": "ff978c195bb2b1f1d2e7845ae383cec402bc02d95ee86b7af02f876f088f56a9",
+  "createdAt": "2026-11-22T02:25:39.049Z"
+}

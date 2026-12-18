@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans CJK SC,54,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,1,0,1,3,0,2,55,55,110,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.25,0:00:02.03,Default,,0,0,0,,私有制，公有制。
+Dialogue: 0,0:00:02.21,0:00:06.05,Default,,0,0,0,,不管你站哪一边，先得\N明白：什么是所有制。
+Dialogue: 0,0:00:06.43,0:00:11.48,Default,,0,0,0,,所有制首先表现为人与物的关\N系——人对物的意志支配，
+Dialogue: 0,0:00:11.48,0:00:12.69,Default,,0,0,0,,和身体占有。
+Dialogue: 0,0:00:12.87,0:00:17.31,Default,,0,0,0,,但它的实质，是通过物中\N介的人与人之间的关系。
+Dialogue: 0,0:00:17.49,0:00:21.59,Default,,0,0,0,,还有一个外在条件：别人\N承认，这个物是你的。
+Dialogue: 0,0:00:21.77,0:00:25.01,Default,,0,0,0,,这样，所有制的关系才真正成立。
+Dialogue: 0,0:00:28.81,0:00:30.45,Default,,0,0,0,,我手上有一只钢笔。
+Dialogue: 0,0:00:30.70,0:00:34.36,Default,,0,0,0,,我通过合法交易得到它\N，它现在在我手里。
+Dialogue: 0,0:00:34.54,0:00:37.14,Default,,0,0,0,,我可以随意处置：用它写作，
+Dialogue: 0,0:00:37.14,0:00:42.35,Default,,0,0,0,,给它灌墨水，或者毁掉它——\N我的意志，完全压在它上面。
+Dialogue: 0,0:00:42.84,0:00:46.60,Default,,0,0,0,,同时我把它握在掌心\N，身体也在占有它。
+Dialogue: 0,0:00:47.12,0:00:52.57,Default,,0,0,0,,可一旦我把笔彻底毁掉，或者我不\N在了，我和它的关系就解除了。
+Dialogue: 0,0:00:57.37,0:00:59.08,Default,,0,0,0,,把笔换成一个工厂。
+Dialogue: 0,0:00:59.26,0:01:05.61,Default,,0,0,0,,就意志支配而言，老板和董事会占\N有生产资料，是事实上的所有者。
+Dialogue: 0,0:01:05.79,0:01:10.69,Default,,0,0,0,,可就身体占有而言，生产资料\N每天都被劳动者握在手里。
+Dialogue: 0,0:01:10.87,0:01:14.97,Default,,0,0,0,,老板不必亲力亲为，他\N发的命令全厂都得听，
+Dialogue: 0,0:01:14.97,0:01:21.13,Default,,0,0,0,,生产资料他可以随意处置，甚至一\N面未见——每天和它们打交道的，
+Dialogue: 0,0:01:21.13,0:01:22.16,Default,,0,0,0,,只有员工。
+Dialogue: 0,0:01:25.93,0:01:28.07,Default,,0,0,0,,这是苏联末期一位厂长。
+Dialogue: 0,0:01:28.54,0:01:31.37,Default,,0,0,0,,法律写着：企业归集体所有。
+Dialogue: 0,0:01:31.55,0:01:35.54,Default,,0,0,0,,可这位厂长一个人决定\N生产、分配和人事，
+Dialogue: 0,0:01:35.54,0:01:39.11,Default,,0,0,0,,把企业收益化为个人\N和小团体的利益。
+Dialogue: 0,0:01:39.29,0:01:43.74,Default,,0,0,0,,工人名义上是所有者，却\N难以监督，也难以问责。
+Dialogue: 0,0:01:44.24,0:01:50.80,Default,,0,0,0,,公有制的法律还在，但控制权、收\N益权、处分权，已经向个人集中。
+Dialogue: 0,0:01:54.49,0:02:00.36,Default,,0,0,0,,可见，名义所有权，与实际占\N有、控制、收益，可以分离。
+Dialogue: 0,0:02:00.67,0:02:04.19,Default,,0,0,0,,判断所有制的实质，\N不能只看法律条文。
+Dialogue: 0,0:02:04.38,0:02:10.58,Default,,0,0,0,,要问四件事：谁真正支配？\N谁取得剩余？谁承担风险？
+Dialogue: 0,0:02:10.58,0:02:12.65,Default,,0,0,0,,谁能够监督问责？
+Dialogue: 0,0:02:12.83,0:02:17.89,Default,,0,0,0,,所有制，是受社会承认和制\N度保障的排他性支配关系。
+Dialogue: 0,0:02:18.07,0:02:22.13,Default,,0,0,0,,所以争论别停在标签上\N——看权利怎么配置。
